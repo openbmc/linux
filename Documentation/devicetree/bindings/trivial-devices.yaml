@@ -67,6 +67,8 @@ properties:
           - arduino,unoq-mcu
             # Temperature monitoring of Astera Labs PT5161L PCIe retimer
           - asteralabs,pt5161l
+            # i2c serial eeprom (EE1004 standard)
+          - atmel,at30tse004a
             # ATECC508A - i2c h/w elliptic curve crypto module
           - atmel,atecc508a
             # ATECC608B - i2c h/w elliptic curve crypto module
