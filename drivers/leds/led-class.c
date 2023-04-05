@@ -67,6 +67,8 @@ static ssize_t brightness_store(struct device *dev,
 	else
 		led_trigger_remove_hw_control(led_cdev);
 
+	/* flush out any request to disable blinking */
+	flush_work(&led_cdev->set_brightness_work);
 	led_set_brightness(led_cdev, state);
 
 	ret = size;
